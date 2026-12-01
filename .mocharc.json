@@ -1,0 +1,11 @@
+{
+  "extension": ["ts"],
+  "spec": "./tests/**/*.spec.ts",
+  "import": "tsx",
+  "recursive": true,
+  "timeout": 5000,
+  "reporter": "spec",
+  "color": true,
+  "watch-files": ["src/**/*.ts", "tests/**/*.ts"],
+  "exit": true
+}
