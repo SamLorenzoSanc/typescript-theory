@@ -11,5 +11,8 @@ describe('add function tests', () => {
     });
     it('add(1.7, 3.5) returns value 5.2', () => {
         expect(add(1.7, 3.5)).to.be.equal(5.2);
+    });
+    it('add(3, 5) returns value 8', () => {
+        expect(add(3, 5)).to.be.equal(8);
     })
 })
